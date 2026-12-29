@@ -1,15 +1,13 @@
 # Hoverboard
 
-The hoverboard from Back to the Future Part II, in 3D in your browser.
+A Back to the Future Part II easter egg for my portfolio.
 
 ![The top of the hoverboard, pink with green and yellow stripes](images/top.png)
 
-[Turn it around yourself](https://jarrad.design/hoverboard/)
+Switch on Time Circuits on a computer at [jarrad.design](https://jarrad.design) and the hoverboard flies in and follows your cursor around the site. You can turn the board over and see the details in the [standalone 3D viewer](https://jarrad.design/hoverboard/).
 
-It's built in code from my own drawings of the board, not a downloaded model. On a computer, switch on Time Circuits at [jarrad.design](https://jarrad.design) and the board flies in and follows your cursor.
+The model is built parametrically in Three.js from my drawings and uses my decal artwork. Its shape comes from measurements in the code, so it can be changed without remodelling it, and a script checks the result against the drawings. The grip and velcro are drawn in code from measurements taken from my photos. The board only loads when Time Circuits is switched on, so other visitors don’t have to download it.
 
 ![The hoverboard from the side and from underneath](images/angles.png)
 
-This is a fan project with no link to the film or its makers. The code is private.
-
-I drew the board and AI wrote the code. See my other tools on [my profile](https://github.com/MrJarrad) and my client work at [jarrad.design](https://jarrad.design).
+A fan project with no link to the film or its makers. The code is private. See my other tools on [my profile](https://github.com/MrJarrad).
