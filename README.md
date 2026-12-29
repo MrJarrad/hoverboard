@@ -1,13 +1,13 @@
 # Hoverboard
 
-A Back to the Future Part II easter egg for my portfolio.
+A parametric Three.js model of the hoverboard from Back to the Future Part II.
 
 ![The top of the hoverboard, pink with green and yellow stripes](images/top.png)
 
-Switch on Time Circuits on a computer at [jarrad.design](https://jarrad.design) and the hoverboard flies in and follows your cursor around the site. You can turn the board over and see the details in the [standalone 3D viewer](https://jarrad.design/hoverboard/).
-
-The model is built parametrically in Three.js from my drawings and uses my decal artwork. Its shape comes from measurements in the code, so it can be changed without remodelling it, and a script checks the result against the drawings. The grip and velcro are drawn in code from measurements taken from my photos. The board only loads when Time Circuits is switched on, so other visitors don’t have to download it.
+The deck mesh is generated in code from a plan outline. Its UV coordinates map separate decal textures onto the top and underside, while procedural textures add surface detail at a smaller scale. The outline, artwork and material detail are defined separately, so the shape can be refined without redrawing the decals.
 
 ![The hoverboard from the side and from underneath](images/angles.png)
 
-A fan project with no link to the film or its makers. The code is private. See my other tools on [my profile](https://github.com/MrJarrad).
+[View the model](https://jarrad.design/hoverboard/)
+
+The code is private. See my other projects on [my profile](https://github.com/MrJarrad).
